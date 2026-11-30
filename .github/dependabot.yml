@@ -8,6 +8,7 @@ updates:
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
+      - "noBump"
     groups:
       uv-production:
         dependency-type: "production"
@@ -21,6 +22,7 @@ updates:
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
+      - "noBump"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -29,3 +31,4 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
+      - "noBump"
